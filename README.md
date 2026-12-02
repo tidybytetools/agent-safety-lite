@@ -1,5 +1,8 @@
 # Agent Safety Lite (free)
 
+[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](https://github.com/tidybytetools/agent-safety-lite/blob/main/LICENSE)
+[![Tests](https://github.com/tidybytetools/agent-safety-lite/actions/workflows/test.yml/badge.svg)](https://github.com/tidybytetools/agent-safety-lite/actions/workflows/test.yml)
+
 A 12-check, read-only scan of a Claude Code or Cursor repo. It looks for leaked secrets, "ignore previous instructions" text, `Bash(*)`, `bypassPermissions`, and hooks that pipe `curl` to a shell. It never prints secret values.
 
 This is the free sample. The paid kit runs 29 checks, asks 10 manual questions, and includes templates, a slash command and a plugin: https://tidybyte.gumroad.com/l/agent-safety-kit
