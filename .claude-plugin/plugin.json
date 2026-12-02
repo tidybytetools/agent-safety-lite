@@ -1,0 +1,10 @@
+{
+  "name": "agent-safety-lite",
+  "description": "12-check scan of a repo's Claude Code / Cursor setup for leaked secrets, Bash(*) permissions and unsafe hooks.",
+  "version": "1.0.0",
+  "author": { "name": "Tidy Byte Tools", "url": "https://tidybytetools.github.io" },
+  "homepage": "https://github.com/tidybytetools/agent-safety-lite",
+  "repository": "https://github.com/tidybytetools/agent-safety-lite",
+  "license": "MIT",
+  "keywords": ["claude-code", "security", "secrets", "agent-skill", "cursor"]
+}
