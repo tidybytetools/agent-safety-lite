@@ -28,6 +28,14 @@ Honest limits: this is a file scan, not a live test of the agent. Findings can b
 
 Made by Tidy Byte Tools. https://tidybytetools.github.io
 
+## Install as an agent skill
+
+```bash
+npx skills add tidybytetools/agent-safety-lite
+```
+
+Then ask: "Run a safety scan on this repo."
+
 ## Install as a Claude Code plugin
 
 ```
