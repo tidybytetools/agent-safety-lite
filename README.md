@@ -26,7 +26,7 @@ python3 tests/test_scanner.py
 
 Honest limits: this is a file scan, not a live test of the agent. Findings can be wrong. Rotate any key the scan finds.
 
-Made by Tidy Byte Tools. https://tidybytetools.github.io
+Made by Tidy Byte Tools. https://tidybytetools.com
 
 ## Install as an agent skill
 
