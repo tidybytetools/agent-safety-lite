@@ -23,6 +23,27 @@ Exit code 1 means NO-GO. Exit code 0 means GO or GO WITH RISKS.
 python3 tests/test_scanner.py
 ```
 
+
+## Use it as an MCP server
+
+Your AI app can call this tool for you. It runs on your computer, reads files only, and sends nothing anywhere.
+
+**One-click (Claude Desktop and other apps that open .mcpb files):** download `agent-safety-lite-1.1.0.mcpb` from the [latest release](https://github.com/tidybytetools/agent-safety-lite/releases/latest) and open it. You need Python 3.8 or newer.
+
+**By hand:** clone this repo and add this to your MCP settings (change the path):
+
+```json
+{"mcpServers": {"agent-safety-lite": {"command": "python3", "args": ["/path/to/agent-safety-lite/mcp/server.py"]}}}
+```
+
+Tools it gives your AI app:
+
+- `scan_agent_setup`: Scan a project folder's agent setup with 12 checks. Read-only.
+
+It is also listed in the official MCP Registry as `com.tidybytetools/agent-safety-lite`.
+
+<!-- mcp-name: com.tidybytetools/agent-safety-lite -->
+
 ## What the paid kit adds
 
 17 more checks (private keys, jailbreak phrasing, hidden comments, remote prompts, sandbox-off flags, deny-list gaps, hook URLs, unpinned MCP packages, long CLAUDE.md files, and more), 7 more manual questions, JSON and Markdown reports with `--only`, a permission baseline, a leaked-key plan, an MCP allowlist, a `/safety-scan` command, and a plugin folder.

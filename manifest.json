@@ -1,0 +1,55 @@
+{
+  "manifest_version": "0.3",
+  "name": "agent-safety-lite",
+  "display_name": "Agent Safety Lite",
+  "version": "1.1.0",
+  "description": "Free 12-check scan of a Claude Code or Cursor setup for leaked keys and risky settings",
+  "long_description": "A read-only scan of a project's AI agent setup (CLAUDE.md, AGENTS.md, .claude, .cursor, MCP config, hooks, skills). It looks for leaked secrets, Bash(*) permissions, bypassPermissions, hooks that pipe curl to a shell, and 'ignore previous instructions' text. It never prints secret values and never changes a file.\n\nWant the rest? Agent Safety Kit (29 checks): https://tidybyte.gumroad.com/l/agent-safety-kit",
+  "author": {
+    "name": "Tidy Byte Tools",
+    "url": "https://tidybytetools.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tidybytetools/agent-safety-lite"
+  },
+  "homepage": "https://tidybytetools.com/tools/agent-safety-lite-free/",
+  "documentation": "https://github.com/tidybytetools/agent-safety-lite#readme",
+  "support": "https://github.com/tidybytetools/agent-safety-lite/issues",
+  "icon": "icon.png",
+  "server": {
+    "type": "python",
+    "entry_point": "mcp/server.py",
+    "mcp_config": {
+      "command": "python",
+      "args": [
+        "${__dirname}/mcp/server.py"
+      ],
+      "env": {}
+    }
+  },
+  "tools": [
+    {
+      "name": "scan_agent_setup",
+      "description": "Scan a project folder's agent setup with 12 checks. Read-only."
+    }
+  ],
+  "keywords": [
+    "security",
+    "claude-code",
+    "cursor",
+    "agents",
+    "scanner"
+  ],
+  "license": "MIT",
+  "compatibility": {
+    "platforms": [
+      "darwin",
+      "win32",
+      "linux"
+    ],
+    "runtimes": {
+      "python": ">=3.8"
+    }
+  }
+}

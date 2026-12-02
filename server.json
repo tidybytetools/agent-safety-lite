@@ -1,0 +1,45 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.tidybytetools/agent-safety-lite",
+  "title": "Agent Safety Lite",
+  "description": "Free 12-check scan of a Claude Code or Cursor setup for leaked keys and risky settings.",
+  "repository": {
+    "url": "https://github.com/tidybytetools/agent-safety-lite",
+    "source": "github"
+  },
+  "websiteUrl": "https://tidybytetools.com/tools/agent-safety-lite-free/",
+  "version": "1.1.0",
+  "icons": [
+    {
+      "src": "https://tidybytetools.com/assets/img/mark-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/tidybytetools/agent-safety-lite/releases/download/v1.1.0/agent-safety-lite-1.1.0.mcpb",
+      "fileSha256": "d69014038edce7fecd76fd4e24d59a86ab2f41eb57dc2c42e23a084eaa53d59c",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "publisher": "Tidy Byte Tools",
+      "pricing": "free",
+      "paidVersions": [
+        {
+          "platform": "Gumroad",
+          "name": "Agent Safety Kit (29 checks)",
+          "url": "https://tidybyte.gumroad.com/l/agent-safety-kit?ref=mcp-registry"
+        }
+      ],
+      "catalog": "https://tidybytetools.com/tools.json"
+    }
+  }
+}
