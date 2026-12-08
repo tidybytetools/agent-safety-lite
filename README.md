@@ -1,5 +1,8 @@
 # Agent Safety Lite (free)
 
+**Install in Claude Code:** `git clone https://github.com/tidybytetools/agent-safety-lite && claude mcp add agent-safety-lite -- python3 "$PWD/agent-safety-lite/mcp/server.py"`  
+**Use it when you ask:** "Scan my Claude Code setup for leaked keys."
+
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](https://github.com/tidybytetools/agent-safety-lite/blob/main/LICENSE)
 [![Tests](https://github.com/tidybytetools/agent-safety-lite/actions/workflows/test.yml/badge.svg)](https://github.com/tidybytetools/agent-safety-lite/actions/workflows/test.yml)
 
