@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.tidybytetools/agent-safety-lite",
   "title": "Agent Safety Lite",
-  "description": "Free 12-check scan of a Claude Code or Cursor setup for leaked keys and risky settings.",
+  "description": "Free AI agent setup safety scan. Use it when you ask: Scan my Claude Code setup for leaked keys.",
   "repository": {
     "url": "https://github.com/tidybytetools/agent-safety-lite",
     "source": "github"
@@ -39,7 +39,19 @@
           "url": "https://tidybyte.gumroad.com/l/agent-safety-kit?ref=mcp-registry"
         }
       ],
-      "catalog": "https://tidybytetools.com/tools.json"
+      "catalog": "https://tidybytetools.com/tools.json",
+      "category": "developer-tools",
+      "keywords": [
+        "agent-skills",
+        "claude-code",
+        "claude-code-plugin",
+        "cursor",
+        "secrets-detection",
+        "security",
+        "developer-tools"
+      ],
+      "install": "git clone https://github.com/tidybytetools/agent-safety-lite && claude mcp add agent-safety-lite -- python3 \"$PWD/agent-safety-lite/mcp/server.py\"",
+      "use_when": "Scan my Claude Code setup for leaked keys."
     }
   }
 }
